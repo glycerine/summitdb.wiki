@@ -19,5 +19,3 @@ OK
 redis> GET mykey
 "Hello"
 ```
-
-**this page was derived from the redis.io website**
