@@ -4,7 +4,7 @@ RAFTSTATS
 Returns the stats for the current server.
 
 ## Return value
-Array that consists of fields and values, where there is one value that follows it's field.
+Array that consists of fields and values where each field is followed by one value.
 
 ## Examples
 ```
