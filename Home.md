@@ -3,7 +3,7 @@
     src="https://github.com/tidwall/summitdb/blob/master/resources/logo.png" 
     width="400" height="98" border="0" alt="SummitDB">
 <br>
-<b>All Commands</b>
+<b><font size="8">All Commands</font></b>
 <br>
 <i>for more information, please check out the project's [README](https://github.com/tidwall/summitdb).</i>
 </p>
