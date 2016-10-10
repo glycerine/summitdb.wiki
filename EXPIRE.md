@@ -14,6 +14,7 @@ It is possible to call EXPIRE using as argument a key that already has an existi
 Integer reply, specifically:
 - 1 if the timeout was set.
 - 0 if key does not exist or the timeout could not be set.
+
 ## Examples
 ```
 redis> SET mykey "Hello"
