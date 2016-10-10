@@ -1,0 +1,1 @@
+*portions of this wiki has been derived from the [redis.io](http://redis.io) website*
