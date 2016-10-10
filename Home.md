@@ -3,7 +3,9 @@
     src="https://github.com/tidwall/summitdb/blob/master/resources/logo.png" 
     width="400" height="98" border="0" alt="SummitDB">
 <br>
-<b>Commands</b>
+<b>All Commands</b>
+<br>
+<i>for more information, please check out the project's [README](https://github.com/tidwall/summitdb).</i>
 </p>
 
 [APPEND](append),
@@ -71,5 +73,5 @@
 [TYPE](type)
 
 
-*for more information, please check out the project's [README](https://github.com/tidwall/summitdb).*
+
 
