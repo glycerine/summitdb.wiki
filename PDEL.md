@@ -1,4 +1,5 @@
 PDEL pattern
+============
 
 Removes all keys that match the specified pattern. 
 
