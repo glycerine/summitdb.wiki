@@ -6,34 +6,21 @@
 <i>This wiki provides documentation for all SummitDB commands. If you would like to learn more about SummitDB please check out the project's main <a href="https://github.com/tidwall/summitdb">README</a> page.</i>
 </p>
 
-## Redis Commands
-[EXPIRE](expire),
-[EXPIREAT](expireat),
-[DBSIZE](dbsize),
-[DEL](del),
-[DUMP](dump),
-[EXISTS](exists),
-[FLUSHDB](flushdb),
-[FLUSHALL](flushall),
-[PDEL](pdel),
-[PERSIST](persist),
-[PEXPIRE](pexpire),
-[PEXPIREAT](pexpireat),
-[PTTL](pttl),
-[RENAME](rename),
-[RENAMENX](renamenx),
-[RESTORE](restore),
-[TTL](ttl),
-[TIME](time),
-[TYPE](type)
-
-## Strings
+## Keys and Values
 [APPEND](APPEND), 
 [BITCOUNT](BITCOUNT), 
 [BITOP](BITOP), 
 [BITPOS](BITPOS), 
+[DBSIZE](dbsize),
 [DECR](DECR), 
 [DECRBY](DECRBY), 
+[DEL](del),
+[DUMP](dump),
+[EXPIRE](expire),
+[EXPIREAT](expireat),
+[EXISTS](exists),
+[FLUSHDB](flushdb),
+[FLUSHALL](flushall),
 [GET](GET), 
 [GETBIT](GETBIT), 
 [GETRANGE](GETRANGE), 
@@ -41,34 +28,35 @@
 [INCR](INCR), 
 [INCRBY](INCRBY), 
 [INCRBYFLOAT](INCRBYFLOAT), 
+[KEYS](keys),
 [MGET](MGET), 
 [MSET](MSET), 
 [MSETNX](MSETNX), 
+[PDEL](pdel),
+[PERSIST](persist),
+[PEXPIRE](pexpire),
+[PEXPIREAT](pexpireat),
 [PSETEX](PSETEX), 
+[PTTL](pttl),
+[RENAME](rename),
+[RENAMENX](renamenx),
+[RESTORE](restore),
 [SET](SET), 
 [SETBIT](SETBIT), 
 [SETEX](SETEX), 
 [SETNX](SETNX), 
 [SETRANGE](SETRANGE), 
 [STRLEN](STRLEN)
+[TTL](ttl),
+[TIME](time),
+[TYPE](type)
 
-## Raft Management
-[RAFTADDPEER](raftaddpeer),
-[RAFTREMOVEPEER](raftremovepeer),
-[RAFTLEADER](raftleader),
-[RAFTSNAPSHOT](raftsnapshot),
-[RAFTSTATE](raftstate),
-[RAFTSTATS](raftstats)
-
-## Indexes
+## Indexes and Iteration
 [DELINDEX](delindex),
 [INDEXES](indexes),
-[SETINDEX](setindex)
-
-## Keys and Index Iteration
-[KEYS](keys),
 [ITER](iter),
 [RECT](rect)
+[SETINDEX](setindex)
 
 ## Transactions
 [MULTI](multi),
@@ -82,3 +70,11 @@
 [EVALSHARO](evalsharo),
 [SCRIPT LOAD](script-load),
 [SCRIPT FLUSH](script-flush),
+
+## Raft
+[RAFTADDPEER](raftaddpeer),
+[RAFTREMOVEPEER](raftremovepeer),
+[RAFTLEADER](raftleader),
+[RAFTSNAPSHOT](raftsnapshot),
+[RAFTSTATE](raftstate),
+[RAFTSTATS](raftstats)
