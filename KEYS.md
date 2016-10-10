@@ -1,0 +1,54 @@
+KEYS pattern [PIVOT value] [LIMIT limit] [DESC|ASC] [WITHVALUES]
+================================================================
+
+Returns keys matching pattern. This operation is used to iterate through the keyspace.
+
+In SummitDB it's OK to use this operation in production. 
+
+## Options
+- PIVOT - The results will include all keys past this value.
+- LIMIT - Limit the number of results.
+- DESC|ASC - Return the results in descending or ascending order.
+- WITHVALUES - Include both the key and value.
+
+## Supported glob-style patterns:
+- h?llo matches hello, hallo and hxllo
+- h*llo matches hllo and heeeello
+
+## Return value
+Array reply: list of keys matching pattern.
+
+##Examples
+```
+redis> MSET one 1 two 2 three 3 four 4
+OK
+redis> KEYS *o*
+1) "one"
+2) "two"
+3) "four"
+redis> KEYS t??
+1) "two"
+redis> KEYS *
+1) "three"
+2) "one"
+3) "two"
+4) "four"
+```
+
+## Iterating
+```
+redis> MSET key:1 1 key:2 2 key:3 3 key:4 4 key:5 5 key:6 6
+OK
+redis> KEYS key:* LIMIT 3
+1) "key:1"
+2) "key:2"
+3) "key:3"
+redis> KEYS key:* PIVOT key:3 LIMIT 3
+1) "key:4"
+2) "key:5"
+3) "key:6"
+redis> KEYS key:* PIVOT key:6 LIMIT 3
+(empty list or set)
+```
+
+
