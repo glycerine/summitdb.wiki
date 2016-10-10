@@ -19,8 +19,9 @@ When an operation is performed between strings having different lengths, all the
 The same holds true for non-existent keys, that are considered as a stream of zero bytes up to the length of the longest string.
 
 ## Return value
-Integer reply
+Integer reply  
 The size of the string stored in the destination key, that is equal to the size of the longest input string.
+
 ##Examples
 ```
 redis> SET key1 "foobar"
@@ -32,13 +33,20 @@ redis> BITOP AND dest key1 key2
 redis> GET dest
 "`bc`ab"
 ```
+
 ## Related Commands
 [APPEND](APPEND), 
 [BITCOUNT](BITCOUNT), 
 [BITOP](BITOP), 
 [BITPOS](BITPOS), 
+[DBSIZE](DBSIZE),
 [DECR](DECR), 
 [DECRBY](DECRBY), 
+[DEL](DEL),
+[EXISTS](EXISTS),
+[EXPIRE](EXPIRE),
+[EXPIREAT](EXPIREAT),
+[FLUSHDB](FLUSHDB),
 [GET](GET), 
 [GETBIT](GETBIT), 
 [GETRANGE](GETRANGE), 
@@ -46,13 +54,19 @@ redis> GET dest
 [INCR](INCR), 
 [INCRBY](INCRBY), 
 [INCRBYFLOAT](INCRBYFLOAT), 
+[KEYS](KEYS),
 [MGET](MGET), 
 [MSET](MSET), 
 [MSETNX](MSETNX), 
-[PSETEX](PSETEX), 
+[PDEL](PDEL),
+[PERSIST](PERSIST),
+[PEXPIRE](PEXPIRE),
+[PEXPIREAT](PEXPIREAT),
+[PTTL](PTTL),
+[RENAME](RENAME),
+[RENAMENX](RENAMENX),
 [SET](SET), 
 [SETBIT](SETBIT), 
-[SETEX](SETEX), 
-[SETNX](SETNX), 
 [SETRANGE](SETRANGE), 
-[STRLEN](STRLEN)
+[STRLEN](STRLEN),
+[TTL](TTL)
