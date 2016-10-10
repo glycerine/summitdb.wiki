@@ -5,8 +5,8 @@ Like [TTL](TTL) this command returns the remaining time to live of a key that ha
 
 ## Return value
 Integer reply: TTL in milliseconds, or a negative value in order to signal an error:
-- The command returns -2 if the key does not exist.
-- The command returns -1 if the key exists but has no associated expire.
+- -2 if the key does not exist.
+- -1 if the key exists but has no associated expire.
 
 ## Examples
 ```
