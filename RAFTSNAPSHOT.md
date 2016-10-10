@@ -11,7 +11,7 @@ Simple string reply: OK if operation was executed correctly.
 redis> RAFTSNAPSHOT
 OK
 ```
-## Raft
+## Related Commands
 [RAFTADDPEER](RAFTADDPEER),
 [RAFTREMOVEPEER](RAFTREMOVEPEER),
 [RAFTLEADER](RAFTLEADER),
