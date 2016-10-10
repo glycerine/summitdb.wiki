@@ -12,8 +12,8 @@ This wiki provides documentation for all of the commands available for SummitDB.
 
 ### Commands
 
-[GET](get)
-[SET](set)
+[GET](get),
+[SET](set),
 
 
 
