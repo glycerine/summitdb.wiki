@@ -19,6 +19,7 @@ In SummitDB it's OK to use this operation in production.
 Array reply: list of keys matching pattern. 
 
 ##Examples
+Basic usage:
 ```
 redis> MSET one 1 two 2 three 3 four 4
 OK
@@ -38,8 +39,7 @@ redis> KEYS * WITHVALUES
 7) "two"
 8) "2"
 ```
-
-## Iterating
+Iterating:
 ```
 redis> MSET key:1 1 key:2 2 key:3 3 key:4 4 key:5 5 key:6 6
 OK
