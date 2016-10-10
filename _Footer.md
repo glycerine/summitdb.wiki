@@ -1,3 +1,3 @@
-This wiki provides documentation for all SummitDB commands. If you would like to learn more about this project please check out the <a href="https://github.com/tidwall/summitdb">README</a>.
+This wiki provides documentation for all SummitDB commands. If you would like to learn more about SummitDB please check out the project's main <a href="https://github.com/tidwall/summitdb">README</a> page.
 
 *portions of this wiki has been derived from the [redis.io](http://redis.io) website*
