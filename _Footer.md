@@ -1,1 +1,0 @@
-*this page is derived from the open source redis.io website*
