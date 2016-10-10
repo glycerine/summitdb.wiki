@@ -1,7 +1,7 @@
 RAFTADDPEER
 ===========
 
-Adds a peer to the server cluster.
+Adds a peer to the server cluster. 
 
 ## Return value
 Simple string reply: OK if RAFTADDPEER execute successfully.
