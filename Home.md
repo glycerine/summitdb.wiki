@@ -15,7 +15,6 @@
 [DECR](DECR), 
 [DECRBY](DECRBY), 
 [DEL](DEL),
-[DUMP](DUMP),
 [EXPIRE](EXPIRE),
 [EXPIREAT](EXPIREAT),
 [EXISTS](EXISTS),
@@ -38,14 +37,11 @@
 [PTTL](pttl),
 [RENAME](rename),
 [RENAMENX](renamenx),
-[RESTORE](restore),
 [SET](SET), 
 [SETBIT](SETBIT), 
 [SETRANGE](SETRANGE), 
 [STRLEN](STRLEN)
-[TTL](ttl),
-[TIME](time),
-[TYPE](type)
+[TTL](ttl)
 
 ## Indexes and Iteration
 [DELINDEX](delindex),
