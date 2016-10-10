@@ -3,7 +3,7 @@
     src="https://github.com/tidwall/summitdb/blob/master/resources/logo.png" 
     width="400" height="98" border="0" alt="SummitDB">
 <br>
-<i>This wiki page provides a documentation for all SummitDB commands. If you would like to learn more about this project please check out the <a href="https://github.com/tidwall/summitdb">README</a>.</i>
+<i>This wiki provides documentation for all SummitDB commands. If you would like to learn more about this project please check out the <a href="https://github.com/tidwall/summitdb">README</a>.</i>
 </p>
 
 ## List of Commands
