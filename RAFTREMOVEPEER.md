@@ -1,0 +1,13 @@
+RAFTREMOVEPEER
+===========
+
+Removes a peer to the server cluster. 
+
+## Return value
+Simple string reply: OK if RAFTREMOVEPEER execute successfully.
+
+## Examples
+```
+redis> RAFTREMOVEPEER 127.0.0.1:7482
+OK
+```
