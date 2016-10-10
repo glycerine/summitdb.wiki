@@ -10,8 +10,10 @@ The timeout can also be cleared, turning the key back into a persistent key, usi
 If a key is renamed with [RENAME](RENAME), the associated time to live is transferred to the new key name.
 
 If a key is overwritten by [RENAME](RENAME), like in the case of an existing key Key_A that is overwritten by a call like `RENAME Key_B Key_A`, it does not matter if the original Key_A had a timeout associated or not, the new key Key_A will inherit all the characteristics of Key_B.
+
 ## Refreshing expires
-It is possible to call EXPIRE using as argument a key that already has an existing expire set. In this case the time to live of a key is updated to the new value. There are many useful applications for this, an example is documented in the Navigation session pattern section below.
+It is possible to call [EXPIRE](EXPIRE) using as argument a key that already has an existing expire set. In this case the time to live of a key is updated to the new value. There are many useful applications for this, an example is documented in the Navigation session pattern section below.
+
 ## Return value
 Integer reply, specifically:
 - 1 if the timeout was set.
