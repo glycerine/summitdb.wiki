@@ -30,43 +30,43 @@
 [MGET](MGET), 
 [MSET](MSET), 
 [MSETNX](MSETNX), 
-[PDEL](pdel),
-[PERSIST](persist),
-[PEXPIRE](pexpire),
-[PEXPIREAT](pexpireat),
-[PTTL](pttl),
-[RENAME](rename),
-[RENAMENX](renamenx),
+[PDEL](PDEL),
+[PERSIST](PERSIST),
+[PEXPIRE](PEXPIRE),
+[PEXPIREAT](PEXPIREAT),
+[PTTL](PTTL),
+[RENAME](RENAME),
+[RENAMENX](RENAMENX),
 [SET](SET), 
 [SETBIT](SETBIT), 
 [SETRANGE](SETRANGE), 
-[STRLEN](STRLEN)
-[TTL](ttl)
+[STRLEN](STRLEN),
+[TTL](TTL)
 
 ## Indexes and Iteration
-[DELINDEX](delindex),
-[INDEXES](indexes),
-[ITER](iter),
-[RECT](rect)
-[SETINDEX](setindex)
+[DELINDEX](DELINDEX),
+[INDEXES](INDEXES),
+[ITER](ITER),
+[RECT](RECT),
+[SETINDEX](SETINDEX)
 
 ## Transactions
-[MULTI](multi),
-[EXEC](exec),
-[DISCARD](discard)
+[MULTI](MULTI),
+[EXEC](EXEC),
+[DISCARD](DISCARD)
 
 ## Scripts
-[EVAL](eval),
-[EVALRO](evalro),
-[EVALSHA](evalsha),
-[EVALSHARO](evalsharo),
-[SCRIPT LOAD](script-load),
-[SCRIPT FLUSH](script-flush),
+[EVAL](EVAL),
+[EVALRO](EVALRO),
+[EVALSHA](EVALSHA),
+[EVALSHARO](EVALSHARO),
+[SCRIPT LOAD](SCRIPT-LOAD),
+[SCRIPT FLUSH](SCRIPT-FLUSH),
 
 ## Raft
-[RAFTADDPEER](raftaddpeer),
-[RAFTREMOVEPEER](raftremovepeer),
-[RAFTLEADER](raftleader),
-[RAFTSNAPSHOT](raftsnapshot),
-[RAFTSTATE](raftstate),
-[RAFTSTATS](raftstats)
+[RAFTADDPEER](RAFTADDPEER),
+[RAFTREMOVEPEER](RAFTREMOVEPEER),
+[RAFTLEADER](RAFTLEADER),
+[RAFTSNAPSHOT](RAFTSNAPSHOT),
+[RAFTSTATE](RAFTSTATE),
+[RAFTSTATS](RAFTSTATS)
