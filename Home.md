@@ -7,71 +7,27 @@
 </p>
 
 ## Redis Commands
-[APPEND](append),
-[BITCOUNT](bitcount),
-[BITOP](bitop),
-[BITPOS](bitpos),
-[EXEC](exec),
 [EXPIRE](expire),
 [EXPIREAT](expireat),
 [DBSIZE](dbsize),
-[DECR](decr),
-[DECRBY](decrby),
 [DEL](del),
-[DELINDEX](delindex),
-[DISCARD](discard),
 [DUMP](dump),
-[EVAL](eval),
-[EVALRO](evalro),
-[EVALSHA](evalsha),
-[EVALSHARO](evalsharo),
 [EXISTS](exists),
 [FLUSHDB](flushdb),
 [FLUSHALL](flushall),
-[GET](get),
-[GETBIT](getbit),
-[GETRANGE](getrange),
-[GETSET](getset),
-[INCR](incr),
-[INCRBY](incrby),
-[INCRBYFLOAT](incrbyfloat),
-[INDEXES](indexes),
-[ITER](iter),
-[KEYS](keys),
-[MGET](mget),
-[MULTI](multi),
-[MSET](mset),
-[MSETNX](msetnx),
 [PDEL](pdel),
 [PERSIST](persist),
 [PEXPIRE](pexpire),
 [PEXPIREAT](pexpireat),
-[PSETEX](psetex),
 [PTTL](pttl),
-[RAFTADDPEER](raftaddpeer),
-[RAFTREMOVEPEER](raftremovepeer),
-[RAFTLEADER](raftleader),
-[RAFTSNAPSHOT](raftsnapshot),
-[RAFTSTATE](raftstate),
-[RAFTSTATS](raftstats),
-[RECT](rect),
 [RENAME](rename),
 [RENAMENX](renamenx),
 [RESTORE](restore),
-[SCRIPT LOAD](script-load),
-[SCRIPT FLUSH](script-flush),
-[SET](set),
-[SETBIT](setbit),
-[SETEX](setex),
-[SETINDEX](setindex),
-[SETNX](setnx),
-[SETRANGE](setrange),
-[STRLEN](strlen),
 [TTL](ttl),
 [TIME](time),
 [TYPE](type)
 
-## String Commands
+## Strings
 [APPEND](APPEND), 
 [BITCOUNT](BITCOUNT), 
 [BITOP](BITOP), 
@@ -96,4 +52,33 @@
 [SETRANGE](SETRANGE), 
 [STRLEN](STRLEN)
 
+## Raft Management
+[RAFTADDPEER](raftaddpeer),
+[RAFTREMOVEPEER](raftremovepeer),
+[RAFTLEADER](raftleader),
+[RAFTSNAPSHOT](raftsnapshot),
+[RAFTSTATE](raftstate),
+[RAFTSTATS](raftstats)
 
+## Indexes
+[DELINDEX](delindex),
+[INDEXES](indexes),
+[SETINDEX](setindex)
+
+## Keys and Index Iteration
+[KEYS](keys),
+[ITER](iter),
+[RECT](rect)
+
+## Transactions
+[MULTI](multi),
+[EXEC](exec),
+[DISCARD](discard)
+
+## Scripts
+[EVAL](eval),
+[EVALRO](evalro),
+[EVALSHA](evalsha),
+[EVALSHARO](evalsharo),
+[SCRIPT LOAD](script-load),
+[SCRIPT FLUSH](script-flush),
