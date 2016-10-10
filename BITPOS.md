@@ -3,13 +3,13 @@ BITPOS key bit [start] [end]
 Return the position of the first bit set to 1 or 0 in a string.
 The position is returned, thinking of the string as an array of bits from left to right, where the first byte's most significant bit is at position 0, the second byte's most significant bit is at position 8, and so forth.
 
-The same bit position convention is followed by GETBIT and SETBIT.
+The same bit position convention is followed by [GETBIT](GETBIT) and [SETBIT](SETBIT).
 
 By default, all the bytes contained in the string are examined. It is possible to look for bits only in a specified interval passing the additional arguments start and end (it is possible to just pass start, the operation will assume that the end is the last byte of the string. However there are semantic differences as explained later). The range is interpreted as a range of bytes and not a range of bits, so start=0 and end=2 means to look at the first three bytes.
 
 Note that bit positions are returned always as absolute values starting from bit zero even when start and end are used to specify a range.
 
-Like for the GETRANGE command start and end can contain negative values in order to index bytes starting from the end of the string, where -1 is the last byte, -2 is the penultimate, and so forth.
+Like for the [GETRANGE](GETRANGE) command start and end can contain negative values in order to index bytes starting from the end of the string, where -1 is the last byte, -2 is the penultimate, and so forth.
 
 Non-existent keys are treated as empty strings.
 
@@ -42,3 +42,39 @@ OK
 redis> BITPOS mykey 1
 (integer) -1
 ```
+## Related Commands
+[APPEND](APPEND), 
+[BITCOUNT](BITCOUNT), 
+[BITOP](BITOP), 
+[BITPOS](BITPOS), 
+[DBSIZE](DBSIZE),
+[DECR](DECR), 
+[DECRBY](DECRBY), 
+[DEL](DEL),
+[EXISTS](EXISTS),
+[EXPIRE](EXPIRE),
+[EXPIREAT](EXPIREAT),
+[FLUSHDB](FLUSHDB),
+[GET](GET), 
+[GETBIT](GETBIT), 
+[GETRANGE](GETRANGE), 
+[GETSET](GETSET), 
+[INCR](INCR), 
+[INCRBY](INCRBY), 
+[INCRBYFLOAT](INCRBYFLOAT), 
+[KEYS](KEYS),
+[MGET](MGET), 
+[MSET](MSET), 
+[MSETNX](MSETNX), 
+[PDEL](PDEL),
+[PERSIST](PERSIST),
+[PEXPIRE](PEXPIRE),
+[PEXPIREAT](PEXPIREAT),
+[PTTL](PTTL),
+[RENAME](RENAME),
+[RENAMENX](RENAMENX),
+[SET](SET), 
+[SETBIT](SETBIT), 
+[SETRANGE](SETRANGE), 
+[STRLEN](STRLEN),
+[TTL](TTL)
