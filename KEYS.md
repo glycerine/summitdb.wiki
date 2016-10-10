@@ -1,7 +1,7 @@
 KEYS pattern [PIVOT value] [LIMIT limit] [DESC|ASC] [WITHVALUES]
 ================================================================
 
-Returns keys matching pattern. This operation is used to iterate through the keyspace.
+Returns keys matching pattern. This operation is used to iterate through the keyspace. The results are ordered by the key.
 
 In SummitDB it's OK to use this operation in production.
 
@@ -16,7 +16,7 @@ In SummitDB it's OK to use this operation in production.
 - h*llo matches hllo and heeeello
 
 ## Return value
-Array reply: list of keys matching pattern.
+Array reply: list of keys matching pattern. 
 
 ##Examples
 ```
@@ -28,11 +28,15 @@ redis> KEYS *o*
 3) "four"
 redis> KEYS t??
 1) "two"
-redis> KEYS *
-1) "three"
-2) "one"
-3) "two"
-4) "four"
+redis> KEYS * WITHVALUES
+1) "four"
+2) "4"
+3) "one"
+4) "1"
+5) "three"
+6) "3"
+7) "two"
+8) "2"
 ```
 
 ## Iterating
