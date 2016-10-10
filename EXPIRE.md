@@ -3,7 +3,7 @@ EXPIRE key seconds
 
 Set a timeout on key. After the timeout has expired, the key will automatically be deleted. A key with an associated timeout is often said to be volatile in Redis terminology.
 
-The timeout will only be cleared by commands that delete or overwrite the contents of the key, including [DEL](DEL), [SET](SET), [GETSET](GETSET) and all the `*STORE` commands. This means that all the operations that conceptually alter the value stored at the key without replacing it with a new one will leave the timeout untouched. For instance, incrementing the value of a key with [INCR](INCR) will leave the timeout untouched.
+The timeout will only be cleared by commands that delete or overwrite the contents of the key, including [DEL](DEL), [SET](SET), [GETSET](GETSET) and all the *STORE commands. This means that all the operations that conceptually alter the value stored at the key without replacing it with a new one will leave the timeout untouched. For instance, incrementing the value of a key with [INCR](INCR) will leave the timeout untouched.
 
 The timeout can also be cleared, turning the key back into a persistent key, using the [PERSIST](PERSISTS) command.
 
