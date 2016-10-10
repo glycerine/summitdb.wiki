@@ -3,11 +3,10 @@
     src="https://github.com/tidwall/summitdb/blob/master/resources/logo.png" 
     width="400" height="98" border="0" alt="SummitDB">
 <br>
-<b><font size="8">All Commands</font></b>
-<br>
-<i>for more information, please check out the project's [README](https://github.com/tidwall/summitdb).</i>
+<i>This wiki page provides a documentation for all SummitDB commands. If you would like to learn more about this project please check out the <a href="https://github.com/tidwall/summitdb">README</a>.</i>
 </p>
 
+## List of Commands
 [APPEND](append),
 [BITCOUNT](bitcount),
 [BITOP](bitop),
