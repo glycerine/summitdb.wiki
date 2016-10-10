@@ -11,7 +11,7 @@ Simple string reply: OK if RAFTREMOVEPEER execute successfully.
 redis> RAFTREMOVEPEER 127.0.0.1:7482
 OK
 ```
-## Raft
+## Related Commands
 [RAFTADDPEER](RAFTADDPEER),
 [RAFTREMOVEPEER](RAFTREMOVEPEER),
 [RAFTLEADER](RAFTLEADER),
