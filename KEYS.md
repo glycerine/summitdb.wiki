@@ -5,6 +5,8 @@ Returns keys matching pattern. This operation is used to iterate through the key
 
 This operation is very fast because the keys are stored in a B-tree. In SummitDB it's OK to use this operation in production.
 
+Please keep in mind that the default LIMIT is 100. This is to keep from accidental `KEYS *` commands against databases with many keys.
+
 ## Options
 - PIVOT value - The results will include all keys past value
 - LIMIT limit - Limit the number of results. The default is 100
