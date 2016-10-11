@@ -62,3 +62,11 @@ redis> RECT fleet '{"pos":"[-117 30],[-112 36]"}'
 5) "fleet:3"
 6) "{\"driver\":\"Pam\",\"pos\":{\"type\":\"Point\",\"coordinates\":[-113.902,31.234]}}"
 ```
+
+## Related commands
+[DELINDEX](DELINDEX),
+[INDEXES](INDEXES),
+[ITER](ITER),
+[RECT](RECT),
+[SETINDEX](SETINDEX)
+
