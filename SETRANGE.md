@@ -1,4 +1,4 @@
-### [README](https://github.com/tidwall/summitdb)
+### [SummitDB README](https://github.com/tidwall/summitdb)
 
 SETRANGE key offset value
 =========================

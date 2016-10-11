@@ -1,4 +1,4 @@
-### [README](https://github.com/tidwall/summitdb)
+### [SummitDB README](https://github.com/tidwall/summitdb)
 
 SET key value [EX seconds] [PX milliseconds] [NX|XX]
 ====================================================

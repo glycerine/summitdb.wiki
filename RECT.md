@@ -1,4 +1,4 @@
-### [README](https://github.com/tidwall/summitdb)
+### [SummitDB README](https://github.com/tidwall/summitdb)
 
 RECT index rectangle [MATCH pattern] [LIMIT limit] [SKIP skip]
 ==============================================================

@@ -1,4 +1,4 @@
-### [README](https://github.com/tidwall/summitdb)
+### [SummitDB README](https://github.com/tidwall/summitdb)
 
 ITER index [PIVOT value] [MATCH pattern] [RANGE min max] [LIMIT limit] [DESC|ASC]
 =================================================================================
