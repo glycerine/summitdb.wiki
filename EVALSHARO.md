@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 EVALSHARO sha1 numkeys key [key ...] arg [arg ...]
 ==================================================
 

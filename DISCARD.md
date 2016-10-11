@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 DISCARD
 =======
 Flushes all previously queued commands in a transaction and restores the connection state to normal.

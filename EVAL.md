@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 EVAL script numkeys key [key ...] arg [arg ...]
 ===============================================
 

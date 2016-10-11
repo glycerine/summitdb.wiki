@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 GETSET key value
 ================
 Atomically sets key to value and returns the old value stored at key. 

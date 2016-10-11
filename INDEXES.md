@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 INDEXES pattern [DETAILS]
 =========================
 Returns all indexes matching pattern. Unless the DETAILS options is specified only the index names are returned.

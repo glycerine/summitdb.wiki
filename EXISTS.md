@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 EXISTS key [key ...]
 ====================
 Returns if key exists.

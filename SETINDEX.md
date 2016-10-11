@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 SETINDEX name pattern ...
 ==========================
 

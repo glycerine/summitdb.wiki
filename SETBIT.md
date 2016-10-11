@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 SETBIT key offset value
 =======================
 Sets or clears the bit at offset in the string value stored at key.

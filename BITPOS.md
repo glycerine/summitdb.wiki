@@ -1,3 +1,5 @@
+### [README](https://github.com/tidwall/summitdb)
+
 BITPOS key bit [start] [end]
 ============================
 Return the position of the first bit set to 1 or 0 in a string.
