@@ -19,7 +19,7 @@ Array reply: list of results.
 
 ## Examples
 
-Using nested [BuntDB Rects](https://github.com/tidwall/buntdb#spatial-bracket-syntax):
+Using [BuntDB Rects](https://github.com/tidwall/buntdb#spatial-bracket-syntax):
 
 ```
 redis> SETINDEX fleet fleet:*:pos SPATIAL
