@@ -17,9 +17,41 @@ Creates an index that is ordered by:
 - FLOAT - 64-bit floating point 
 - UINT - 64-bit unsigned integer
 
-SETINDEX name pattern JSON path [COLLATE collate] [ASC|DESC] [...]
+SETINDEX name pattern JSON path [CS] [COLLATE collate] [ASC|DESC] [...]
 ------------------------------------------------------------------
-Create an index on a JSON value based on the specified path. The path is in [GJSON format](https://github.com/tidwall/gjson).
+Create an index on a JSON value based on the specified path. The path uses the the [GJSON Path Syntax](https://github.com/tidwall/gjson#path-syntax).
+
+A JSON index supports for multiple value. Similar to a SQL multi column index. For example:
+
+```
+redis> SETINDEX last_name_age * JSON name.last JSON age
+OK
+redis> SET user1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+OK
+redis> SET user2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+OK
+redis> SET user3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+OK
+redis> SET user4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+OK
+redis> SET user5 '{"name":{"first":"Sam","last":"Anderson"},"age":51}'
+OK
+redis> SET user6 '{"name":{"first":"Melinda","last":"Prichard"},"age":44}'
+OK
+redis> ITER last_name_age
+ 1) "user5"
+ 2) "{\"name\":{\"first\":\"Sam\",\"last\":\"Anderson\"},\"age\":51}"
+ 3) "user3"
+ 4) "{\"name\":{\"first\":\"Carol\",\"last\":\"Anderson\"},\"age\":52}"
+ 5) "user4"
+ 6) "{\"name\":{\"first\":\"Alan\",\"last\":\"Cooper\"},\"age\":28}"
+ 7) "user1"
+ 8) "{\"name\":{\"first\":\"Tom\",\"last\":\"Johnson\"},\"age\":38}"
+ 9) "user6"
+10) "{\"name\":{\"first\":\"Melinda\",\"last\":\"Prichard\"},\"age\":44}"
+11) "user2"
+12) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
+```
 
 
 
