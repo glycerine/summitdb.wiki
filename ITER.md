@@ -3,7 +3,7 @@ ITER index [PIVOT value] [RANGE min max] [LIMIT limit] [DESC|ASC]
 
 Iterate through a specified index. This works in a similar manner to [KEYS](KEYS). 
 
-This operation is very fast because the values are stored in a B-tree. In SummitDB it's OK to use this operation in production.
+This operation is very fast because the values are stored in a B-tree. 
 
 Please keep in mind that the default LIMIT is 100. This is to keep from having an accidental `ITER index` command on an index with lots of values. When specified, LIMIT is not constrained to 100 and can be any positive number.
 
