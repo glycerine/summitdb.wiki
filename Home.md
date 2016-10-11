@@ -48,7 +48,12 @@
 [INDEXES](INDEXES),
 [ITER](ITER),
 [RECT](RECT),
-[SETINDEX](SETINDEX)
+[SETINDEX (JSON)](SETINDEX-(JSON)),
+[SETINDEX (text)](SETINDEX-(text)),
+[SETINDEX (numeric)](SETINDEX-(numeric)),
+[SETINDEX (spatial)](SETINDEX-(spatial))
+
+
 
 ## Transactions
 [MULTI](MULTI),
