@@ -3,7 +3,7 @@ KEYS pattern [PIVOT value] [LIMIT limit] [DESC|ASC] [WITHVALUES]
 
 Returns keys matching pattern. This operation is used to iterate through the keyspace. The results are ordered by the key.
 
-In SummitDB it's OK to use this operation in production.
+This operation is very fast because the keys are stored in a B-tree. In SummitDB it's OK to use this operation in production.
 
 ## Options
 - PIVOT value - The results will include all keys past value.
