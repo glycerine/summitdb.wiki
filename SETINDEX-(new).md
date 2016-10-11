@@ -3,7 +3,7 @@ SETINDEX name pattern ...
 
 Set an index. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
 
-An index allows for ordering by values rather than keys. It's implemented as a B-tree structure that supports fast and stable retrieval of values.
+A index allows for ordering by values rather than keys. A non-spatial index is implemented as a B-tree structure that supports fast and stable retrieval of values. A spatial index is implemented as an R-tree structure for handling values that operate in multiple-dimensions.
 
 There are four major types of indexes that SummitDB supports. 
 
@@ -86,7 +86,7 @@ Simple string reply: OK if SETINDEX was executed correctly.
 
 ## Examples
 
-So to create an index that is numerically ordered on an age key, we could use:
+To create an index that is numerically ordered on an age key, we could use:
 
 ```
 redis> SETINDEX ages user:*:age INT
@@ -210,7 +210,6 @@ Set an index ordered by a user-defined function. This operation will replace an 
 
 The **function** parameter is a Javascript function which uses a signature that takes two arguments and returns a boolean. A return value of **true** means that the first argument is less-than the second argument. 
 
-
 The most simplest example is:
 
 ```javascript
@@ -265,4 +264,10 @@ redis> ITER ssn
 SETINDEX name pattern SPATIAL [JSON path]
 =========================================
 
+Set an index for storing rectangles in an R-tree. An R-tree is organized in a similar manner as a B-tree, and both are balanced trees. But, an R-tree is special because it can operate on data that is in multiple dimensions. This is super handy for Geospatial applications.
 
+The values must be in one of the following formats:
+
+- [BuntDB Rect](https://github.com/tidwall/buntdb#spatial-bracket-syntax) - A simple format that defines multi-dimensional rectangles
+- [WKT](https://en.wikipedia.org/wiki/Well-known_text) - A common textual format that is used in many SQL databases. Supports Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon, and GeometryCollection.
+- [GeoJSON](http://geojson.org/) - A popular JSON format that is similar to WKT. It's used by many applications such as MongoDB
