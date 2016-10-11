@@ -272,7 +272,7 @@ The values must be in one of the following formats:
 - [WKT](https://en.wikipedia.org/wiki/Well-known_text) - A common textual format that is used in many SQL databases. Supports Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon, and GeometryCollection.
 - [GeoJSON](http://geojson.org/) - A popular JSON format that is similar to WKT. It's used by many applications such as MongoDB
 
-The **JSON path** option tells the index to use a field in a JSON document rather than the entire value. For example:
+The **JSON path** option tells the index to use a field in a JSON document rather than the entire value. The path uses [GJSON path syntax](https://github.com/tidwall/gjson#path-syntax). For example:
 
 ```
 SETINDEX pos trucks:* SPATIAL JSON pos
