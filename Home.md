@@ -1,5 +1,3 @@
-### [README](https://github.com/tidwall/summitdb)
-
 <p align="center">
 <img 
     src="https://github.com/tidwall/summitdb/blob/master/resources/logo.png" 
