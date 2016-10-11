@@ -7,11 +7,11 @@ Integer reply: the value of key after the increment
 
 ## Examples
 ```
-redis> SET mykey "10"
+> SET mykey "10"
 OK
-redis> INCR mykey
+> INCR mykey
 (integer) 11
-redis> GET mykey
+> GET mykey
 "11"
 ```
 

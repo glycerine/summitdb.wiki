@@ -10,11 +10,11 @@ Simple string reply
 
 ## Examples
 ```
-redis> MSET key1 "Hello" key2 "World"
+> MSET key1 "Hello" key2 "World"
 OK
-redis> GET key1
+> GET key1
 "Hello"
-redis> GET key2
+> GET key2
 "World"
 ```
 ## Related Commands

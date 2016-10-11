@@ -7,11 +7,11 @@ Integer reply: the length of the string at key, or 0 when key does not exist.
 
 ## Examples
 ```
-redis> SET mykey "Hello world"
+> SET mykey "Hello world"
 OK
-redis> STRLEN mykey
+> STRLEN mykey
 (integer) 11
-redis> STRLEN nonexisting
+> STRLEN nonexisting
 (integer) 0
 ```
 ## Related Commands

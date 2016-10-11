@@ -24,23 +24,23 @@ Array reply: list of results.
 ## Examples
 
 ```
-redis> SETINDEX names user:*:name TEXT
+> SETINDEX names user:*:name TEXT
 OK
-redis> SET user:0:name tom
+> SET user:0:name tom
 OK
-redis> SET user:1:name Randi
+> SET user:1:name Randi
 OK
-redis> SET user:2:name jane
+> SET user:2:name jane
 OK
-redis> SET user:4:name Janet
+> SET user:4:name Janet
 OK
-redis> SET user:5:name Paula
+> SET user:5:name Paula
 OK
-redis> SET user:6:name peter
+> SET user:6:name peter
 OK
-redis> SET user:7:name Terri
+> SET user:7:name Terri
 OK
-redis> ITER names
+> ITER names
  1) "user:2:name"
  2) "jane"
  3) "user:4:name"
@@ -55,32 +55,32 @@ redis> ITER names
 12) "Terri"
 13) "user:0:name"
 14) "tom"
-redis> ITER names MATCH *2*
+> ITER names MATCH *2*
 1) "user:2:name"
 2) "jane"
-redis> ITER names LIMIT 3
-1) "user:2:name"
-2) "jane"
-3) "user:4:name"
-4) "Janet"
-5) "user:5:name"
-6) "Paula"
-redis> ITER names LIMIT 3
+> ITER names LIMIT 3
 1) "user:2:name"
 2) "jane"
 3) "user:4:name"
 4) "Janet"
 5) "user:5:name"
 6) "Paula"
-redis> ITER names RANGE matt peter
+> ITER names LIMIT 3
+1) "user:2:name"
+2) "jane"
+3) "user:4:name"
+4) "Janet"
+5) "user:5:name"
+6) "Paula"
+> ITER names RANGE matt peter
 1) "user:5:name"
 2) "Paula"
 3) "user:6:name"
 4) "peter"
-redis> ITER names RANGE matt peter LIMIT 1
+> ITER names RANGE matt peter LIMIT 1
 1) "user:5:name"
 2) "Paula"
-redis> ITER names RANGE matt +inf
+> ITER names RANGE matt +inf
  1) "user:5:name"
  2) "Paula"
  3) "user:6:name"

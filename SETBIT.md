@@ -9,11 +9,11 @@ Integer reply: the original bit value stored at offset.
 
 ## Examples
 ```
-redis> SETBIT mykey 7 1
+> SETBIT mykey 7 1
 (integer) 0
-redis> SETBIT mykey 7 0
+> SETBIT mykey 7 0
 (integer) 1
-redis> GET mykey
+> GET mykey
 "\u0000"
 ```
 ## Related Commands

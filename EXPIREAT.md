@@ -12,13 +12,13 @@ Integer reply, specifically:
 
 ## Examples
 ```
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> EXISTS mykey
+> EXISTS mykey
 (integer) 1
-redis> EXPIREAT mykey 1293840000
+> EXPIREAT mykey 1293840000
 (integer) 1
-redis> EXISTS mykey
+> EXISTS mykey
 (integer) 0
 ```
 

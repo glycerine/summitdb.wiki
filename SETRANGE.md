@@ -9,18 +9,18 @@ Integer reply: the length of the string after it was modified by the command.
 ## Examples
 Basic usage:
 ```
-redis> SET key1 "Hello World"
+> SET key1 "Hello World"
 OK
-redis> SETRANGE key1 6 "Redis"
+> SETRANGE key1 6 "Redis"
 (integer) 11
-redis> GET key1
+> GET key1
 "Hello Redis"
 ```
 Example of zero padding:
 ```
-redis> SETRANGE key2 6 "Redis"
+> SETRANGE key2 6 "Redis"
 (integer) 11
-redis> GET key2
+> GET key2
 "\u0000\u0000\u0000\u0000\u0000\u0000Redis"
 ```
 ## Related Commands

@@ -27,19 +27,19 @@ However, this behavior changes if you are looking for clear bits and specify a r
 
 ## Examples
 ```
-redis> SET mykey "\xff\xf0\x00"
+> SET mykey "\xff\xf0\x00"
 OK
-redis> BITPOS mykey 0
+> BITPOS mykey 0
 (integer) 12
-redis> SET mykey "\x00\xff\xf0"
+> SET mykey "\x00\xff\xf0"
 OK
-redis> BITPOS mykey 1 0
+> BITPOS mykey 1 0
 (integer) 8
-redis> BITPOS mykey 1 2
+> BITPOS mykey 1 2
 (integer) 16
-redis> set mykey "\x00\x00\x00"
+> set mykey "\x00\x00\x00"
 OK
-redis> BITPOS mykey 1
+> BITPOS mykey 1
 (integer) -1
 ```
 ## Related Commands

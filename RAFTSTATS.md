@@ -8,7 +8,7 @@ Array that consists of fields and values where each field is followed by one val
 
 ## Examples
 ```
-redis> RAFTSTATS
+> RAFTSTATS
  1) "applied_index"
  2) "0"
  3) "commit_index"

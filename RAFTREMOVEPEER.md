@@ -8,7 +8,7 @@ Simple string reply: OK if RAFTREMOVEPEER execute successfully.
 
 ## Examples
 ```
-redis> RAFTREMOVEPEER 127.0.0.1:7482
+> RAFTREMOVEPEER 127.0.0.1:7482
 OK
 ```
 ## Related Commands

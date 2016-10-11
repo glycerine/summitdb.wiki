@@ -10,9 +10,9 @@ Integer reply:
 
 ## Examples
 ```
-redis> SETINDEX idx1 * TEXT
+> SETINDEX idx1 * TEXT
 OK
-redis> DELINDEX idx1
+> DELINDEX idx1
 (integer) 1
 ```
 

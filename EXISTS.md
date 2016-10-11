@@ -11,15 +11,15 @@ Integer reply, specifically:
 
 ## Examples
 ```
-redis> SET key1 "Hello"
+> SET key1 "Hello"
 OK
-redis> EXISTS key1
+> EXISTS key1
 (integer) 1
-redis> EXISTS nosuchkey
+> EXISTS nosuchkey
 (integer) 0
-redis> SET key2 "World"
+> SET key2 "World"
 OK
-redis> EXISTS key1 key2 nosuchkey
+> EXISTS key1 key2 nosuchkey
 (integer) 2
 ```
 ## Related Commands

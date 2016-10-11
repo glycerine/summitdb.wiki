@@ -7,14 +7,14 @@ Array reply: list of indexes matching pattern.
 
 ## Examples
 ```
-redis> SETINDEX name user:*:name TEXT
+> SETINDEX name user:*:name TEXT
 OK
-redis> SETINDEX age user:*:age INT
+> SETINDEX age user:*:age INT
 OK
-redis> INDEXES *
+> INDEXES *
 1) "age"
 2) "name"
-redis> INDEXES * DETAILS
+> INDEXES * DETAILS
 1) "age"
 2) "user:*:age"
 3) 1) 1) "int"

@@ -6,11 +6,11 @@ Removes the specified keys. A key is ignored if it does not exist.
 Integer reply: The number of keys that were removed.
 ## Examples
 ```
-redis> SET key1 "Hello"
+> SET key1 "Hello"
 OK
-redis> SET key2 "World"
+> SET key2 "World"
 OK
-redis> DEL key1 key2 key3
+> DEL key1 key2 key3
 (integer) 2
 ```
 ## Related Commands

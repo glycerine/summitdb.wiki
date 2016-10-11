@@ -12,13 +12,13 @@ The number of bits set to 1.
 
 ## Examples
 ```
-redis> SET mykey "foobar"
+> SET mykey "foobar"
 OK
-redis> BITCOUNT mykey
+> BITCOUNT mykey
 (integer) 26
-redis> BITCOUNT mykey 0 0
+> BITCOUNT mykey 0 0
 (integer) 4
-redis> BITCOUNT mykey 1 1
+> BITCOUNT mykey 1 1
 (integer) 6
 ```
 ## Related Commands

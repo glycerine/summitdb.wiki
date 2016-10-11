@@ -9,13 +9,13 @@ See [INCR](INCR) for extra information on increment/decrement operations.
 Integer reply: the value of key after the decrement
 ## Examples
 ```
-redis> SET mykey "10"
+> SET mykey "10"
 OK
-redis> DECR mykey
+> DECR mykey
 (integer) 9
-redis> SET mykey "234293482390480948029348230948"
+> SET mykey "234293482390480948029348230948"
 OK
-redis> DECR mykey
+> DECR mykey
 ERR value is not an integer or out of range
 ```
 ## Related Commands

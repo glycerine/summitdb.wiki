@@ -9,9 +9,9 @@ See [INCR](INCR) for extra information on increment/decrement operations.
 Integer reply: the value of key after the decrement
 ## Examples
 ```
-redis> SET mykey "10"
+> SET mykey "10"
 OK
-redis> DECRBY mykey 3
+> DECRBY mykey 3
 (integer) 7
 ```
 ## Related Commands

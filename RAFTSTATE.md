@@ -11,7 +11,7 @@ Bulk string reply:
 
 ## Examples
 ```
-redis> RAFTSTATE
+> RAFTSTATE
 "Leader"
 ```
 ## Related Commands

@@ -8,11 +8,11 @@ Simple string reply
 
 ## Examples
 ```
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> RENAME mykey myotherkey
+> RENAME mykey myotherkey
 OK
-redis> GET myotherkey
+> GET myotherkey
 "Hello"
 ```
 ## Related Commands

@@ -8,7 +8,7 @@ Simple string reply: OK if RAFTADDPEER execute successfully.
 
 ## Examples
 ```
-redis> RAFTADDPEER 127.0.0.1:7482
+> RAFTADDPEER 127.0.0.1:7482
 OK
 ```
 

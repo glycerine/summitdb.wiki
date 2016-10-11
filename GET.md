@@ -8,11 +8,11 @@ Bulk string reply: the value of key, or nil when key does not exist.
 
 ## Examples
 ```
-redis> GET nonexisting
+> GET nonexisting
 (nil)
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> GET mykey
+> GET mykey
 "Hello"
 ```
 

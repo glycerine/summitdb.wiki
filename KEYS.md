@@ -25,15 +25,15 @@ Array reply: list of keys matching pattern.
 ##Examples
 Basic usage:
 ```
-redis> MSET one 1 two 2 three 3 four 4
+> MSET one 1 two 2 three 3 four 4
 OK
-redis> KEYS *o*
+> KEYS *o*
 1) "one"
 2) "two"
 3) "four"
-redis> KEYS t??
+> KEYS t??
 1) "two"
-redis> KEYS * WITHVALUES
+> KEYS * WITHVALUES
 1) "four"
 2) "4"
 3) "one"
@@ -45,17 +45,17 @@ redis> KEYS * WITHVALUES
 ```
 Iterating:
 ```
-redis> MSET key:1 1 key:2 2 key:3 3 key:4 4 key:5 5 key:6 6
+> MSET key:1 1 key:2 2 key:3 3 key:4 4 key:5 5 key:6 6
 OK
-redis> KEYS key:* LIMIT 3
+> KEYS key:* LIMIT 3
 1) "key:1"
 2) "key:2"
 3) "key:3"
-redis> KEYS key:* PIVOT key:3 LIMIT 3
+> KEYS key:* PIVOT key:3 LIMIT 3
 1) "key:4"
 2) "key:5"
 3) "key:6"
-redis> KEYS key:* PIVOT key:6 LIMIT 3
+> KEYS key:* PIVOT key:6 LIMIT 3
 (empty list or set)
 ```
 

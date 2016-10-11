@@ -14,9 +14,9 @@ Simple string reply: OK if SET was executed correctly. Null reply: a Null Bulk R
 
 ## Examples
 ```
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> GET mykey
+> GET mykey
 "Hello"
 ```
 ## Related Commands

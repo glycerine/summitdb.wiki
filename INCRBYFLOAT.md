@@ -8,15 +8,15 @@ Bulk string reply: the value of key after the increment.
 
 ## Examples
 ```
-redis> SET mykey 10.50
+> SET mykey 10.50
 OK
-redis> INCRBYFLOAT mykey 0.1
+> INCRBYFLOAT mykey 0.1
 "10.6"
-redis> INCRBYFLOAT mykey -5
+> INCRBYFLOAT mykey -5
 "5.6"
-redis> SET mykey 5.0e3
+> SET mykey 5.0e3
 OK
-redis> INCRBYFLOAT mykey 2.0e2
+> INCRBYFLOAT mykey 2.0e2
 "5200"
 ```
 

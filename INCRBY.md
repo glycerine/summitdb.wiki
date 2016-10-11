@@ -10,9 +10,9 @@ Integer reply: the value of key after the increment
 
 ## Examples
 ```
-redis> SET mykey "10"
+> SET mykey "10"
 OK
-redis> INCRBY mykey 5
+> INCRBY mykey 5
 (integer) 15
 ```
 

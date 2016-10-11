@@ -10,15 +10,15 @@ Bulk string reply
 
 ##Examples
 ```
-redis> SET mykey "This is a string"
+> SET mykey "This is a string"
 OK
-redis> GETRANGE mykey 0 3
+> GETRANGE mykey 0 3
 "This"
-redis> GETRANGE mykey -3 -1
+> GETRANGE mykey -3 -1
 "ing"
-redis> GETRANGE mykey 0 -1
+> GETRANGE mykey 0 -1
 "This is a string"
-redis> GETRANGE mykey 10 100
+> GETRANGE mykey 10 100
 "string"
 ```
 

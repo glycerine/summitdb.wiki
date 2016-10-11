@@ -8,7 +8,7 @@ Simple string reply: OK if operation was executed correctly.
 
 ## Examples
 ```
-redis> RAFTSNAPSHOT
+> RAFTSNAPSHOT
 OK
 ```
 ## Related Commands

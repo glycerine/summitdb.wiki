@@ -9,13 +9,13 @@ Integer reply, specifically:
 
 ## Examples
 ```
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> SET myotherkey "World"
+> SET myotherkey "World"
 OK
-redis> RENAMENX mykey myotherkey
+> RENAMENX mykey myotherkey
 (integer) 0
-redis> GET myotherkey
+> GET myotherkey
 "World"
 ```
 ## Related Commands

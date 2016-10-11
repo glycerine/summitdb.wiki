@@ -13,11 +13,11 @@ Integer reply, specifically:
 
 ## Examples
 ```
-redis> MSETNX key1 "Hello" key2 "there"
+> MSETNX key1 "Hello" key2 "there"
 (integer) 1
-redis> MSETNX key2 "there" key3 "world"
+> MSETNX key2 "there" key3 "world"
 (integer) 0
-redis> MGET key1 key2 key3
+> MGET key1 key2 key3
 1) "Hello"
 2) "there"
 3) (nil)

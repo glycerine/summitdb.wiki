@@ -8,11 +8,11 @@ Integer reply: The number of keys that were removed.
 
 ## Examples
 ```
-redis> SET key1 "Hello"
+> SET key1 "Hello"
 OK
-redis> SET key2 "World"
+> SET key2 "World"
 OK
-redis> PDEL key*
+> PDEL key*
 (integer) 2
 ```
 ## Related Commands

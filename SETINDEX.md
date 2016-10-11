@@ -34,23 +34,23 @@ Simple string reply: OK if SETINDEX was executed correctly.
 Let's say you want to create an index for ordering names:
 
 ```
-redis> SETINDEX names user:*:name TEXT
+> SETINDEX names user:*:name TEXT
 OK
-redis> SET user:0:name tom
+> SET user:0:name tom
 OK
-redis> SET user:1:name Randi
+> SET user:1:name Randi
 OK
-redis> SET user:2:name jane
+> SET user:2:name jane
 OK
-redis> SET user:4:name Janet
+> SET user:4:name Janet
 OK
-redis> SET user:5:name Paula
+> SET user:5:name Paula
 OK
-redis> SET user:6:name peter
+> SET user:6:name peter
 OK
-redis> SET user:7:name Terri
+> SET user:7:name Terri
 OK
-redis> ITER names
+> ITER names
  1) "user:2:name"
  2) "jane"
  3) "user:4:name"
@@ -89,23 +89,23 @@ Simple string reply: OK if SETINDEX was executed correctly.
 To create an index that is numerically ordered on an age key, we could use:
 
 ```
-redis> SETINDEX ages user:*:age INT
+> SETINDEX ages user:*:age INT
 OK
-redis> SET user:0:age 35
+> SET user:0:age 35
 OK
-redis> SET user:1:age 49
+> SET user:1:age 49
 OK
-redis> SET user:2:age 13
+> SET user:2:age 13
 OK
-redis> SET user:4:age 63
+> SET user:4:age 63
 OK
-redis> SET user:5:age 8
+> SET user:5:age 8
 OK
-redis> SET user:6:age 3
+> SET user:6:age 3
 OK
-redis> SET user:7:age 16
+> SET user:7:age 16
 OK
-redis> ITER ages
+> ITER ages
  1) "user:6:name" 
  2) "3"
  3) "user:5:name"
@@ -149,17 +149,17 @@ Simple string reply: OK if SETINDEX was executed correctly.
 Single value index:
 
 ```
-redis> SETINDEX last_name * JSON name.last
+> SETINDEX last_name * JSON name.last
 OK
-redis> SET user:1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+> SET user:1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
 OK
-redis> SET user:2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+> SET user:2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
 OK
-redis> SET user:3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+> SET user:3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
 OK
-redis> SET user:4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+> SET user:4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
 OK
-redis> ITER last_name
+> ITER last_name
 1) "user:3"
 2) "{\"name\":{\"first\":\"Carol\",\"last\":\"Anderson\"},\"age\":52}"
 3) "user:4"
@@ -173,21 +173,21 @@ redis> ITER last_name
 Multi value index:
 
 ```
-redis> SETINDEX last_name_age * JSON name.last JSON age
+> SETINDEX last_name_age * JSON name.last JSON age
 OK
-redis> SET user:1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+> SET user:1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
 OK
-redis> SET user:2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+> SET user:2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
 OK
-redis> SET user:3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+> SET user:3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
 OK
-redis> SET user:4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+> SET user:4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
 OK
-redis> SET user:5 '{"name":{"first":"Sam","last":"Anderson"},"age":51}'
+> SET user:5 '{"name":{"first":"Sam","last":"Anderson"},"age":51}'
 OK
-redis> SET user:6 '{"name":{"first":"Melinda","last":"Prichard"},"age":44}'
+> SET user:6 '{"name":{"first":"Melinda","last":"Prichard"},"age":44}'
 OK
-redis> ITER last_name_age
+> ITER last_name_age
  1) "user:5"
  2) "{\"name\":{\"first\":\"Sam\",\"last\":\"Anderson\"},\"age\":51}"
  3) "user:3"
@@ -242,15 +242,15 @@ Simple string reply: OK if SETINDEX was executed correctly.
 Order by social security number:
 
 ```
-redis> SETINDEX ssn user:*:ssn EVAL "function(a, b){var aparts=a.split('-');var bparts=b.split('-');for (var i=0;i<3;i++){if (parseInt(aparts[i])<parseInt(bparts[i])){return true;}if (parseInt(aparts[i])>parseInt(bparts[i])){return false;}}return false;}"
+> SETINDEX ssn user:*:ssn EVAL "function(a, b){var aparts=a.split('-');var bparts=b.split('-');for (var i=0;i<3;i++){if (parseInt(aparts[i])<parseInt(bparts[i])){return true;}if (parseInt(aparts[i])>parseInt(bparts[i])){return false;}}return false;}"
 OK
-redis> set user:1:ssn 483-23-1234
+> set user:1:ssn 483-23-1234
 OK
-redis> set user:2:ssn 903-12-8735
+> set user:2:ssn 903-12-8735
 OK
-redis> set user:3:ssn 120-77-9812
+> set user:3:ssn 120-77-9812
 OK
-redis> ITER ssn
+> ITER ssn
 1) "user:3:ssn"
 2) "120-77-9812"
 3) "user:1:ssn"
@@ -306,17 +306,17 @@ Simple string reply: OK if SETINDEX was executed correctly.
 Using BuntDB Rects:
 
 ```
-redis> SETINDEX fleet fleet:*:pos SPATIAL
+> SETINDEX fleet fleet:*:pos SPATIAL
 OK
-redis> SET fleet:0:pos "[-115.567 33.532]"
+> SET fleet:0:pos "[-115.567 33.532]"
 OK
-redis> SET fleet:1:pos "[-121.896 32.334]"
+> SET fleet:1:pos "[-121.896 32.334]"
 OK
-redis> SET fleet:2:pos "[-116.671 35.735]"
+> SET fleet:2:pos "[-116.671 35.735]"
 OK
-redis> SET fleet:3:pos "[-113.902 31.234]"
+> SET fleet:3:pos "[-113.902 31.234]"
 OK
-redis> RECT fleet "[-117 30],[-112 36]"
+> RECT fleet "[-117 30],[-112 36]"
 1) "fleet:0:pos"
 2) "[-115.567 33.532]"
 3) "fleet:2:pos"
@@ -328,17 +328,17 @@ redis> RECT fleet "[-117 30],[-112 36]"
 Using nested GeoJSON:
 
 ```
-redis> SETINDEX fleet fleet:* SPATIAL JSON pos
+> SETINDEX fleet fleet:* SPATIAL JSON pos
 OK
-redis> SET fleet:0 '{"driver":"Janet","pos":{"type":"Point","coordinates":[-115.567,33.532]}}'
+> SET fleet:0 '{"driver":"Janet","pos":{"type":"Point","coordinates":[-115.567,33.532]}}'
 OK
-redis> SET fleet:1 '{"driver":"Tom","pos":{"type":"Point","coordinates":[-121.896,32.334]}}'
+> SET fleet:1 '{"driver":"Tom","pos":{"type":"Point","coordinates":[-121.896,32.334]}}'
 OK
-redis> SET fleet:2 '{"driver":"Andrew","pos":{"type":"Point","coordinates":[-116.671,35.735]}}'
+> SET fleet:2 '{"driver":"Andrew","pos":{"type":"Point","coordinates":[-116.671,35.735]}}'
 OK
-redis> SET fleet:3 '{"driver":"Pam","pos":{"type":"Point","coordinates":[-113.902,31.234]}}'
+> SET fleet:3 '{"driver":"Pam","pos":{"type":"Point","coordinates":[-113.902,31.234]}}'
 OK
-redis> RECT fleet '{"pos":"[-117 30],[-112 36]"}'
+> RECT fleet '{"pos":"[-117 30],[-112 36]"}'
 1) "fleet:0"
 2) "{\"driver\":\"Janet\",\"pos\":{\"type\":\"Point\",\"coordinates\":[-115.567,33.532]}}"
 3) "fleet:2"

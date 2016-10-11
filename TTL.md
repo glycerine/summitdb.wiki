@@ -11,11 +11,11 @@ Integer reply: TTL in seconds, or a negative value in order to signal an error:
 
 ## Examples
 ```
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> EXPIRE mykey 10
+> EXPIRE mykey 10
 (integer) 1
-redis> TTL mykey
+> TTL mykey
 (integer) 10
 ```
 ## Related Commands

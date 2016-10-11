@@ -24,13 +24,13 @@ The size of the string stored in the destination key, that is equal to the size 
 
 ##Examples
 ```
-redis> SET key1 "foobar"
+> SET key1 "foobar"
 OK
-redis> SET key2 "abcdef"
+> SET key2 "abcdef"
 OK
-redis> BITOP AND dest key1 key2
+> BITOP AND dest key1 key2
 (integer) 6
-redis> GET dest
+> GET dest
 "`bc`ab"
 ```
 

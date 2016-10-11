@@ -9,13 +9,13 @@ Integer reply, specifically:
 
 ## Examples
 ```
-redis> SET mykey "Hello"
+> SET mykey "Hello"
 OK
-redis> PEXPIREAT mykey 1555555555005
+> PEXPIREAT mykey 1555555555005
 (integer) 1
-redis> TTL mykey
+> TTL mykey
 (integer) 79416613
-redis> PTTL mykey
+> PTTL mykey
 (integer) 79416612543
 ```
 ## Related Commands

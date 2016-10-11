@@ -8,13 +8,13 @@ Integer reply: the length of the string after the append operation.
 
 ## Examples
 ```
-redis> EXISTS mykey
+> EXISTS mykey
 (integer) 0
-redis> APPEND mykey "Hello"
+> APPEND mykey "Hello"
 (integer) 5
-redis> APPEND mykey " World"
+> APPEND mykey " World"
 (integer) 11
-redis> GET mykey
+> GET mykey
 "Hello World"
 ```
 
