@@ -224,13 +224,38 @@ function(a, b){
     var aparts = a.split('-');
     var bparts = b.split('-');
     for (var i=0;i<3;i++){
-        if (parseInt(aparts[i]) < parseInt(bparts[i]){
+        if (parseInt(aparts[i]) < parseInt(bparts[i])){
             return true
         }
-        if (parseInt(aparts[i]) > parseInt(bparts[i]){
+        if (parseInt(aparts[i]) > parseInt(bparts[i])){
             return false
         }
     }
     return false
 }
+```
+
+## Return value
+Simple string reply: OK if SETINDEX was executed correctly.
+
+## Examples
+
+Order by social security number:
+
+```
+redis> SETINDEX ssn user:*:ssn EVAL "function(a, b){var aparts=a.split('-');var bparts=b.split('-');for (var i=0;i<3;i++){if (parseInt(aparts[i])<parseInt(bparts[i])){return true;}if (parseInt(aparts[i])>parseInt(bparts[i])){return false;}}return false;}"
+OK
+redis> set user:1:ssn 483-23-1234
+OK
+redis> set user:2:ssn 903-12-8735
+OK
+redis> set user:3:ssn 120-77-9812
+OK
+redis> ITER ssn
+1) "user:3:ssn"
+2) "120-77-9812"
+3) "user:1:ssn"
+4) "483-23-1234"
+5) "user:2:ssn"
+6) "903-12-8735"
 ```
