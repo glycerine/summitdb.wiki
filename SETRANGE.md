@@ -7,6 +7,8 @@ Overwrites part of the string stored at key, starting at the specified offset, f
 Integer reply: the length of the string after it was modified by the command.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 Basic usage:
 ```
 > SET key1 "Hello World"

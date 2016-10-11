@@ -9,6 +9,8 @@ When offset is beyond the string length, the string is assumed to be a contiguou
 Integer reply: the bit value stored at offset.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SETBIT mykey 7 1
 (integer) 0

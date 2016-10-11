@@ -7,6 +7,8 @@ Returns the values of all specified keys. For every key that does not hold a str
 Array reply: list of values at the specified keys.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET key1 "Hello"
 OK

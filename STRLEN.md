@@ -6,6 +6,8 @@ Returns the length of the string value stored at key.
 Integer reply: the length of the string at key, or 0 when key does not exist.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET mykey "Hello world"
 OK

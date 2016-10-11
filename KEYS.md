@@ -23,6 +23,8 @@ Please keep in mind that the default LIMIT is 100. This is to keep from having a
 Array reply: list of keys matching pattern. 
 
 ##Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 Basic usage:
 ```
 > MSET one 1 two 2 three 3 four 4

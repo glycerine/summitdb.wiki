@@ -13,6 +13,8 @@ XX -- Only set the key if it already exist.
 Simple string reply: OK if SET was executed correctly. Null reply: a Null Bulk Reply is returned if the SET operation was not performed because the user specified the NX or XX option but the condition was not met.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET mykey "Hello"
 OK

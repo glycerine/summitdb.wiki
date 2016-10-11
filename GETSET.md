@@ -4,6 +4,10 @@ Atomically sets key to value and returns the old value stored at key.
 
 ## Design pattern
 [GETSET](GETSET) can be used together with [INCR](INCR) for counting with atomic reset. For example: a process may call [INCR](INCR) against the key mycounter every time some event occurs, but from time to time we need to get the value of the counter and reset it to zero atomically. This can be done using `GETSET mycounter "0"`:
+
+## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > INCR mycounter
 (integer) 1

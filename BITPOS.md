@@ -26,6 +26,7 @@ Basically, the function considers the right of the string as padded with zeros i
 However, this behavior changes if you are looking for clear bits and specify a range with both start and end. If no clear bit is found in the specified range, the function returns -1 as the user specified a clear range and there are no 0 bits in that range.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
 ```
 > SET mykey "\xff\xf0\x00"
 OK

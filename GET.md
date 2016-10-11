@@ -7,6 +7,8 @@ Get the value of key. If the key does not exist the special value nil is returne
 Bulk string reply: the value of key, or nil when key does not exist.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > GET nonexisting
 (nil)

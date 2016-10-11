@@ -11,6 +11,7 @@ Integer reply
 The number of bits set to 1.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
 ```
 > SET mykey "foobar"
 OK

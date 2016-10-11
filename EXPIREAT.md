@@ -11,6 +11,8 @@ Integer reply, specifically:
 - 0 if key does not exist or the timeout could not be set (see: [EXPIRE](EXPIRE)).
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET mykey "Hello"
 OK

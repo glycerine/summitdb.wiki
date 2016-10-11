@@ -6,6 +6,8 @@ Returns all indexes matching pattern. Unless the DETAILS options is specified on
 Array reply: list of indexes matching pattern. 
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SETINDEX name user:*:name TEXT
 OK

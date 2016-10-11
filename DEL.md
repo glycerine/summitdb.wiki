@@ -2,9 +2,13 @@ DEL key [key ...]
 =================
 
 Removes the specified keys. A key is ignored if it does not exist.
+
 ## Return value
 Integer reply: The number of keys that were removed.
+
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET key1 "Hello"
 OK

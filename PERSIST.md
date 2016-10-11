@@ -1,6 +1,5 @@
 PERSIST key
 ===========
-
 Remove the existing timeout on key, turning the key from volatile (a key with an expire set) to persistent (a key that will never expire as no timeout is associated).
 
 ## Return value
@@ -9,6 +8,8 @@ Integer reply, specifically:
 - 0 if key does not exist or does not have an associated timeout.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET mykey "Hello"
 OK
@@ -21,6 +22,7 @@ OK
 > TTL mykey
 (integer) -1
 ```
+
 ## Related Commands
 [APPEND](APPEND), 
 [BITCOUNT](BITCOUNT), 

@@ -23,6 +23,7 @@ Integer reply
 The size of the string stored in the destination key, that is equal to the size of the longest input string.
 
 ##Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
 ```
 > SET key1 "foobar"
 OK

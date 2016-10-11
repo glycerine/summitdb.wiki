@@ -9,6 +9,8 @@ The function handles out of range requests by limiting the resulting range to th
 Bulk string reply
 
 ##Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET mykey "This is a string"
 OK

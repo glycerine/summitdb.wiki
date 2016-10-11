@@ -9,6 +9,8 @@ See [INCR](INCR) for extra information on increment/decrement operations.
 Integer reply: the value of key after the increment
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > SET mykey "10"
 OK

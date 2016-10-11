@@ -7,6 +7,8 @@ Adds a peer to the server cluster.
 Simple string reply: OK if RAFTADDPEER execute successfully.
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 ```
 > RAFTADDPEER 127.0.0.1:7482
 OK

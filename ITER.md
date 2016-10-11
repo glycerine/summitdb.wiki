@@ -22,6 +22,8 @@ Please keep in mind that the default LIMIT is 100. This is to keep from having a
 Array reply: list of results. 
 
 ## Examples
+*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SETINDEX names user:*:name TEXT
