@@ -271,3 +271,30 @@ The values must be in one of the following formats:
 - [BuntDB Rect](https://github.com/tidwall/buntdb#spatial-bracket-syntax) - A simple format that defines multi-dimensional rectangles
 - [WKT](https://en.wikipedia.org/wiki/Well-known_text) - A common textual format that is used in many SQL databases. Supports Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon, and GeometryCollection.
 - [GeoJSON](http://geojson.org/) - A popular JSON format that is similar to WKT. It's used by many applications such as MongoDB
+
+The **JSON path** option tells the index to use a field in a JSON document rather than the entire value. For example:
+
+```
+SETINDEX pos trucks:* SPATIAL JSON pos
+```
+
+Tells the index to use the "pos" value inside a JSON document such as:
+
+```json
+{
+  "driver": "Janet",
+  "speed": 35,
+  "pos": {"type":"Point","coordinates":[-115.121,33.897]}
+}
+```
+
+Or:
+
+```json
+{
+  "driver": "Janet",
+  "speed": 35,
+  "pos": "[-115.121 33.897]"
+}
+```
+
