@@ -1,9 +1,9 @@
-SETINDEX index pattern ...
+SETINDEX name pattern ...
 ==========================
 
-Creates a new index or replaces an existing one. 
+Set an index. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
 
-An index allows for ordering by values rather than keys. An index is implemented as a B-tree structure that supports fast and stable retrieval of the rows.
+An index allows for ordering by values rather than keys. It's implemented as a B-tree structure that supports fast and stable retrieval of values.
 
 There are four major types of indexes that SummitDB supports. 
 
@@ -11,10 +11,10 @@ There are four major types of indexes that SummitDB supports.
 - [Number](#number) - int64, uint64, and floats
 - [JSON](#json) - document fields. Similar to MongoDB
 - [Spatial](#spatial) - multi-dimensional for geospatial, time, and ranges
-
+- [Custom](#custom) - User-defined indexes using Javascript
 
 <a name="text"></a>
-SETINDEX index pattern TEXT [CS] [COLLATE collate] [DESC]
+SETINDEX name pattern TEXT [CS] [COLLATE collate] [DESC]
 =========================================================
 
 Set an index ordered by text or binary. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
@@ -68,7 +68,7 @@ redis> ITER names
 
 
 <a name="number"></a>
-SETINDEX index pattern INT|UINT|FLOAT [DESC]
+SETINDEX name pattern INT|UINT|FLOAT [DESC]
 ============================================
 
 Set an index ordered numerically. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
@@ -122,3 +122,12 @@ redis> ITER ages
 13) "user:4:name"
 14) "63"
 ````
+
+<a name="json"></a>
+SETINDEX index pattern JSON path [CS] [COLLATE collate] [DESC] [...]
+====================================================================
+
+Set an index ordered by a value in a JSON document. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
+
+The **path** parameter is the path to the JSON field. It uses [GJSON path syntax](https://github.com/tidwall/gjson#path-syntax).
+
