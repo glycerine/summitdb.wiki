@@ -260,4 +260,4 @@ redis> ITER ssn
 6) "903-12-8735"
 ```
 
-*Please note that the example above puts the javascript function on one line so that it's easy to cut-and-paste into the redis-cli. Multi line javascript supported with standard clients, such as [redigo](https://github.com/garyburd/redigo).*
+*Please note that the example above puts the javascript function on one line so that it's easy to cut-and-paste into the redis-cli. Multi-line javascript is supported with standard clients, such as [redigo](https://github.com/garyburd/redigo).*
