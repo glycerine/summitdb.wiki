@@ -10,8 +10,9 @@ There are four major types of indexes that SummitDB supports.
 - [Text](#text) - text and binary
 - [Number](#number) - int64, uint64, and floats
 - [JSON](#json) - document fields. Similar to MongoDB
+- [User-defined](#user-defined) - User-defined indexes using Javascript
 - [Spatial](#spatial) - multi-dimensional for geospatial, time, and ranges
-- [Custom](#custom) - User-defined indexes using Javascript
+
 
 <a name="text"></a>
 SETINDEX name pattern TEXT [CS] [COLLATE collate] [DESC]
@@ -171,7 +172,6 @@ redis> ITER last_name
 
 Multi value index:
 
-
 ```
 redis> SETINDEX last_name_age * JSON name.last JSON age
 OK
@@ -202,4 +202,35 @@ redis> ITER last_name_age
 12) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
 ```
 
+<a name="user-defined"></a>
+SETINDEX name pattern EVAL function [DESC]
+==========================================
 
+Set an index ordered by a user-defined function. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
+
+The **function** parameter is a Javascript function which uses a signature that takes two arguments and returns a boolean. A return value of **true** means that the first argument is less-than the second argument. 
+
+
+The most simplest example is:
+
+```javascript
+function(a, b) { return a < b; }
+```
+
+This example shows how to compare [Social Security Numbers](https://en.wikipedia.org/wiki/Social_Security_number):
+
+```javascript
+function(a, b){
+    var aparts = a.split('-');
+    var bparts = b.split('-');
+    for (var i=0;i<3;i++){
+        if (parseInt(aparts[i]) < parseInt(bparts[i]){
+            return true
+        }
+        if (parseInt(aparts[i]) > parseInt(bparts[i]){
+            return false
+        }
+    }
+    return false
+}
+```
