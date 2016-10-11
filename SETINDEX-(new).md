@@ -217,7 +217,7 @@ The most simplest example is:
 function(a, b) { return a < b; }
 ```
 
-This example shows how to compare [Social Security Numbers](https://en.wikipedia.org/wiki/Social_Security_number):
+It could also be much more complex, for example here's how to compare [Social Security Numbers](https://en.wikipedia.org/wiki/Social_Security_number):
 
 ```javascript
 function(a, b){
