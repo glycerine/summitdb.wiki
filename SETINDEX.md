@@ -19,9 +19,21 @@ Creates an index that is ordered by:
 
 SETINDEX name pattern JSON path [CS] [COLLATE collate] [ASC|DESC] [...]
 ------------------------------------------------------------------
-Create an index on a JSON value based on the specified path. The path uses the the [GJSON Path Syntax](https://github.com/tidwall/gjson#path-syntax).
+Create an index on a JSON value based on the specified path. The path uses the the [GJSON Path Syntax](https://github.com/tidwall/gjson#path-syntax). The **CS** option indicates that it should be a case-sensitive ordering when the JSON value is a string.
 
-A JSON index supports for multiple value. Similar to a SQL multi column index. For example:
+[Multi values](#multi-value-json) can be chained together to create a multi-value index, similar to a multi-column SQL index.
+
+
+
+SETINDEX name pattern SPATIAL [PATH path]
+-----------------------------------------
+
+
+
+
+## Examples
+
+#### Multi Value JSON
 
 ```
 redis> SETINDEX last_name_age * JSON name.last JSON age
@@ -52,11 +64,5 @@ redis> ITER last_name_age
 11) "user2"
 12) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
 ```
-
-
-
-SETINDEX name pattern SPATIAL [PATH path]
------------------------------------------
-
 
 
