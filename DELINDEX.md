@@ -16,5 +16,10 @@ redis> DELINDEX idx1
 (integer) 1
 ```
 
-
+## Related commands
+[DELINDEX](DELINDEX),
+[INDEXES](INDEXES),
+[ITER](ITER),
+[RECT](RECT),
+[SETINDEX](SETINDEX)
 
