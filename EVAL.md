@@ -1,10 +1,10 @@
 EVAL script numkeys key [key ...] arg [arg ...]
 ===============================================
 
+*Please note that the [EVAL](EVAL) and [EVALSHA](EVALSHA) commands are for read-write scripts, while [EVALRO](EVALRO) and [EVALSHARO](EVALSHARO) are recommended for read-only scripts.*
+
 ## Introduction to EVAL
 [EVAL](EVAL) and [EVALSHA](EVALSHA) are used to evaluate scripts using Javascript.
-
-*The [EVALRO](EVALRO) and [EVALSHARO](EVALSHARO) are recommended for read-only scripts.*
 
 The first argument of [EVAL](EVAL) is a Javascript script. 
 
