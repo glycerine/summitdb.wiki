@@ -48,10 +48,7 @@
 [INDEXES](INDEXES),
 [ITER](ITER),
 [RECT](RECT),
-[SETINDEX (json)](SETINDEX-(json)),
-[SETINDEX (text)](SETINDEX-(text)),
-[SETINDEX (numeric)](SETINDEX-(numeric)),
-[SETINDEX (spatial)](SETINDEX-(spatial))
+[SETINDEX](SETINDEX)
 
 
 
