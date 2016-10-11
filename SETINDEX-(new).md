@@ -67,4 +67,58 @@ redis> ITER names
 ````
 
 
+<a name="number"></a>
+SETINDEX index pattern INT|UINT|FLOAT [DESC]
+============================================
 
+Set an index ordered numerically. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
+
+
+
+## Options
+
+- INT - order on 64-bit signed integer
+- UINT - order on 64-bit unsigned integer 
+- FLOAT - order on 64-bit floating point
+- DESC - order descending
+
+## Return value
+Simple string reply: OK if SET was executed correctly.
+
+## Examples
+
+So to create an index that is numerically ordered on an age key, we could use:
+
+```
+redis> SETINDEX ages user:*:age INT
+OK
+redis> SET user:0:age 35
+OK
+redis> SET user:1:age 49
+OK
+redis> SET user:2:age 13
+OK
+redis> SET user:4:age 63
+OK
+redis> SET user:5:age 8
+OK
+redis> SET user:6:age 3
+OK
+redis> SET user:7:age 16
+OK
+redis> ITER ages
+ 1) "user:6:name" 
+ 2) "3"
+ 3) "user:5:name"
+ 4) "8"
+ 5) "user:2:name"
+ 6) "13"
+ 7) "user:7:name"
+ 8) "16"
+ 9) "user:0:name"
+10) "35"
+11) "user:1:name"
+12) "49"
+13) "user:4:name"
+14) "63"
+````
