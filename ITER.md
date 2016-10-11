@@ -93,4 +93,12 @@ redis> ITER names RANGE matt +inf
 10) "tom"
 ```
 
+## Related commands
+[DELINDEX](DELINDEX),
+[INDEXES](INDEXES),
+[ITER](ITER),
+[RECT](RECT),
+[SETINDEX](SETINDEX)
+
+
 
