@@ -9,5 +9,5 @@ Evaluates a script cached on the server side by its SHA1 digest. Scripts are cac
 [EVALSHA](EVALSHA),
 [EVALSHARO](EVALSHARO),
 [SCRIPT LOAD](SCRIPT-LOAD),
-[SCRIPT FLUSH](SCRIPT-FLUSH),
+[SCRIPT FLUSH](SCRIPT-FLUSH)
 
