@@ -127,7 +127,7 @@ SETINDEX index pattern JSON path [CS] [COLLATE collate] [DESC] [...]
 
 Set an index ordered by a value in a JSON document. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
 
-The **path** parameter to a JSON field, and uses [GJSON path syntax](https://github.com/tidwall/gjson#path-syntax).
+The **path** parameter points to a JSON field, and uses [GJSON path syntax](https://github.com/tidwall/gjson#path-syntax).
 
 There's also support for multi value indexes. Similar to a SQL multi column index. This can be done by chaining indexes together like: 
 ```
