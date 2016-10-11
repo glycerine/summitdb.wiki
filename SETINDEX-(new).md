@@ -26,7 +26,7 @@ Set an index ordered by text or binary. This operation will replace an existing 
 - DESC - order descending
 
 ## Return value
-Simple string reply: OK if SET was executed correctly.
+Simple string reply: OK if SETINDEX was executed correctly.
 
 ## Examples
 
@@ -81,7 +81,7 @@ Set an index ordered numerically. This operation will replace an existing index 
 - DESC - order descending
 
 ## Return value
-Simple string reply: OK if SET was executed correctly.
+Simple string reply: OK if SETINDEX was executed correctly.
 
 ## Examples
 
@@ -141,7 +141,7 @@ SETINDEX last_name_age user:* JSON name.last JSON age
 - DESC - order descending
 
 ## Return value
-Simple string reply: OK if SET was executed correctly.
+Simple string reply: OK if SETINDEX was executed correctly.
 
 ## Examples
 
@@ -170,5 +170,36 @@ redis> ITER last_name
 ```
 
 Multi value index:
+
+
+```
+redis> SETINDEX last_name_age * JSON name.last JSON age
+OK
+redis> SET user:1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+OK
+redis> SET user:2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+OK
+redis> SET user:3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+OK
+redis> SET user:4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+OK
+redis> SET user:5 '{"name":{"first":"Sam","last":"Anderson"},"age":51}'
+OK
+redis> SET user:6 '{"name":{"first":"Melinda","last":"Prichard"},"age":44}'
+OK
+redis> ITER last_name_age
+ 1) "user:5"
+ 2) "{\"name\":{\"first\":\"Sam\",\"last\":\"Anderson\"},\"age\":51}"
+ 3) "user:3"
+ 4) "{\"name\":{\"first\":\"Carol\",\"last\":\"Anderson\"},\"age\":52}"
+ 5) "user:4"
+ 6) "{\"name\":{\"first\":\"Alan\",\"last\":\"Cooper\"},\"age\":28}"
+ 7) "user:1"
+ 8) "{\"name\":{\"first\":\"Tom\",\"last\":\"Johnson\"},\"age\":38}"
+ 9) "user:6"
+10) "{\"name\":{\"first\":\"Melinda\",\"last\":\"Prichard\"},\"age\":44}"
+11) "user:2"
+12) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
+```
 
 
