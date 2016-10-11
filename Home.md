@@ -50,8 +50,6 @@
 [RECT](RECT),
 [SETINDEX](SETINDEX)
 
-
-
 ## Transactions
 [MULTI](MULTI),
 [EXEC](EXEC),
