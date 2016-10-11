@@ -264,7 +264,7 @@ redis> ITER ssn
 SETINDEX name pattern SPATIAL [JSON path]
 =========================================
 
-Set an index for storing rectangles in an R-tree. An R-tree is organized in a similar manner as a B-tree, and both are balanced trees. But, an R-tree is special because it can operate on data that is in multiple dimensions. This is super handy for Geospatial applications.
+Set an index for storing rectangles in an R-tree. An R-tree is organized in a similar manner as a B-tree, and both are balanced trees. Except an R-tree is special because it can operate on data that is in multiple dimensions. This is super handy for Geospatial applications.
 
 The values must be in one of the following formats:
 
