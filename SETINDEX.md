@@ -21,7 +21,7 @@ SETINDEX name pattern JSON path [CS] [COLLATE collate] [ASC|DESC] [...]
 ------------------------------------------------------------------
 Create an index on a JSON value based on the specified path. The path uses the the [GJSON Path Syntax](https://github.com/tidwall/gjson#path-syntax). The **CS** option indicates that it should be a case-sensitive ordering when the JSON value is a string.
 
-[Multi values](#multi-value-json) can be chained together to create a multi-value index, similar to a multi-column SQL index.
+[Multi values](#json-multi-value-index) can be chained together to create a multi-value index, similar to a multi-column SQL index.
 
 
 
@@ -33,7 +33,55 @@ SETINDEX name pattern SPATIAL [PATH path]
 
 ## Examples
 
-#### Multi Value JSON
+#### JSON - text field
+
+```
+redis> SETINDEX last_name * JSON name.last
+OK
+redis> SET user1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+OK
+redis> SET user2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+OK
+redis> SET user3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+OK
+redis> SET user4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+OK
+redis> ITER last_name
+1) "user3"
+2) "{\"name\":{\"first\":\"Carol\",\"last\":\"Anderson\"},\"age\":52}"
+3) "user4"
+4) "{\"name\":{\"first\":\"Alan\",\"last\":\"Cooper\"},\"age\":28}"
+5) "user1"
+6) "{\"name\":{\"first\":\"Tom\",\"last\":\"Johnson\"},\"age\":38}"
+7) "user2"
+8) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
+```
+
+#### JSON - numeric field
+
+```
+redis> SETINDEX age * JSON age
+OK
+redis> SET user1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+OK
+redis> SET user2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+OK
+redis> SET user3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+OK
+redis> SET user4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+OK
+redis> ITER age
+1) "user4"
+2) "{\"name\":{\"first\":\"Alan\",\"last\":\"Cooper\"},\"age\":28}"
+3) "user1"
+4) "{\"name\":{\"first\":\"Tom\",\"last\":\"Johnson\"},\"age\":38}"
+5) "user2"
+6) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
+7) "user3"
+8) "{\"name\":{\"first\":\"Carol\",\"last\":\"Anderson\"},\"age\":52}"
+```
+
+#### JSON - multi-value indexes
 
 ```
 redis> SETINDEX last_name_age * JSON name.last JSON age
