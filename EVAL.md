@@ -69,3 +69,12 @@ OK
 
 The client library implementation can always optimistically send EVALSHA under the hood even when the client actually calls EVAL, in the hope the script was already seen by the server. If the NOSCRIPT error is returned EVAL will be used instead.
 Passing keys and arguments as additional EVAL arguments is also very useful in this context as the script string remains constant and can be efficiently cached by Redis.
+
+## Related Commands
+[EVAL](EVAL),
+[EVALRO](EVALRO),
+[EVALSHA](EVALSHA),
+[EVALSHARO](EVALSHARO),
+[SCRIPT LOAD](SCRIPT-LOAD),
+[SCRIPT FLUSH](SCRIPT-FLUSH),
+
