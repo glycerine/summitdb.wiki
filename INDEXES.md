@@ -22,3 +22,10 @@ redis> INDEXES * DETAILS
 5) "user:*:name"
 6) 1) 1) "text"
 ```
+
+## Related commands
+[DELINDEX](DELINDEX),
+[INDEXES](INDEXES),
+[ITER](ITER),
+[RECT](RECT),
+[SETINDEX](SETINDEX)
