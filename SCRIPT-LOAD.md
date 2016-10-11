@@ -11,3 +11,11 @@ Please refer to the [EVAL](EVAL) documentation for detailed information about Su
 
 ## Return value
 Bulk string reply This command returns the SHA1 digest of the script added into the script cache.
+## Related Commands
+[EVAL](EVAL),
+[EVALRO](EVALRO),
+[EVALSHA](EVALSHA),
+[EVALSHARO](EVALSHARO),
+[SCRIPT LOAD](SCRIPT-LOAD),
+[SCRIPT FLUSH](SCRIPT-FLUSH),
+
