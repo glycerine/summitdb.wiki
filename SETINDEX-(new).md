@@ -303,6 +303,8 @@ Simple string reply: OK if SETINDEX was executed correctly.
 
 ## Examples
 
+Using BuntDB Rects:
+
 ```
 redis> SETINDEX fleet fleet:*:pos SPATIAL
 OK
@@ -322,3 +324,26 @@ redis> RECT fleet "[-117 30],[-112 36]"
 5) "fleet:3:pos"
 6) "[-113.902 31.234]"
 ```
+
+Using nested GeoJSON:
+
+```
+redis> SETINDEX fleet fleet:* SPATIAL JSON pos
+OK
+redis> SET fleet:0 '{"driver":"Janet","pos":{"type":"Point","coordinates":[-115.567,33.532]}}'
+OK
+redis> SET fleet:1 '{"driver":"Tom","pos":{"type":"Point","coordinates":[-121.896,32.334]}}'
+OK
+redis> SET fleet:2 '{"driver":"Andrew","pos":{"type":"Point","coordinates":[-116.671,35.735]}}'
+OK
+redis> SET fleet:3 '{"driver":"Pam","pos":{"type":"Point","coordinates":[-113.902,31.234]}}'
+OK
+redis> RECT fleet '{"pos":"[-117 30],[-112 36]"}'
+1) "fleet:0"
+2) "{\"driver\":\"Janet\",\"pos\":{\"type\":\"Point\",\"coordinates\":[-115.567,33.532]}}"
+3) "fleet:2"
+4) "{\"driver\":\"Andrew\",\"pos\":{\"type\":\"Point\",\"coordinates\":[-116.671,35.735]}}"
+5) "fleet:3"
+6) "{\"driver\":\"Pam\",\"pos\":{\"type\":\"Point\",\"coordinates\":[-113.902,31.234]}}"
+```
+
