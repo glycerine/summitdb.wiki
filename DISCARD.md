@@ -4,3 +4,8 @@ Flushes all previously queued commands in a transaction and restores the connect
 
 ## Return value
 Simple string reply: always OK.
+
+## Related Commands
+[MULTI](MULTI),
+[EXEC](EXEC),
+[DISCARD](DISCARD)
