@@ -77,9 +77,9 @@ Set an index ordered numerically. This operation will replace an existing index 
 
 ## Options
 
-- INT - order on 64-bit signed integer
-- UINT - order on 64-bit unsigned integer 
-- FLOAT - order on 64-bit floating point
+- INT - use 64-bit signed integer
+- UINT - use 64-bit unsigned integer 
+- FLOAT - use 64-bit floating point
 - DESC - order descending
 
 ## Return value
