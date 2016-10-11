@@ -73,8 +73,6 @@ SETINDEX name pattern INT|UINT|FLOAT [DESC]
 
 Set an index ordered numerically. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
 
-
-
 ## Options
 
 - INT - use 64-bit signed integer
@@ -129,5 +127,48 @@ SETINDEX index pattern JSON path [CS] [COLLATE collate] [DESC] [...]
 
 Set an index ordered by a value in a JSON document. This operation will replace an existing index with the same name. The second parameter is a pattern that is used to filter on keys.
 
-The **path** parameter is the path to the JSON field. It uses [GJSON path syntax](https://github.com/tidwall/gjson#path-syntax).
+The **path** parameter to a JSON field, and uses [GJSON path syntax](https://github.com/tidwall/gjson#path-syntax).
+
+There's also support for multi value indexes. Similar to a SQL multi column index. This can be done by chaining indexes together like: 
+```
+SETINDEX last_name_age user:* JSON name.last JSON age
+```
+
+## Options
+
+- CS - case-sensitive ordering, useful for raw binary
+- COLLATE - collate i18n ordering. This is similar to the SQL COLLATE keyword found in traditional databases
+- DESC - order descending
+
+## Return value
+Simple string reply: OK if SET was executed correctly.
+
+## Examples
+
+Single value index:
+
+```
+redis> SETINDEX last_name * JSON name.last
+OK
+redis> SET user:1 '{"name":{"first":"Tom","last":"Johnson"},"age":38}'
+OK
+redis> SET user:2 '{"name":{"first":"Janet","last":"Prichard"},"age":47}'
+OK
+redis> SET user:3 '{"name":{"first":"Carol","last":"Anderson"},"age":52}'
+OK
+redis> SET user:4 '{"name":{"first":"Alan","last":"Cooper"},"age":28}'
+OK
+redis> ITER last_name
+1) "user:3"
+2) "{\"name\":{\"first\":\"Carol\",\"last\":\"Anderson\"},\"age\":52}"
+3) "user:4"
+4) "{\"name\":{\"first\":\"Alan\",\"last\":\"Cooper\"},\"age\":28}"
+5) "user:1"
+6) "{\"name\":{\"first\":\"Tom\",\"last\":\"Johnson\"},\"age\":38}"
+7) "user:2"
+8) "{\"name\":{\"first\":\"Janet\",\"last\":\"Prichard\"},\"age\":47}"
+```
+
+Multi value index:
+
 
