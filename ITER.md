@@ -9,7 +9,7 @@ Please keep in mind that the default LIMIT is 100. This is to keep from having a
 
 ## Options
 - **PIVOT value** - The results will include all keys past value
-- **RANGE min max** - Constrain the result between specified range. To return a single item you should use the RANGE with min and max being the same value, and LIMIT equal to 1. The values **-inf** and **+inf** may be used for boundless ranges.
+- **RANGE min max** - Constrain the result between specified range. The values **-inf** and **+inf** may be used for boundless ranges. To return a single item you should use the RANGE with min and max being the same value, and LIMIT equal to 1. 
 - **LIMIT limit** - Limit the number of results. The default is 100
 - **DESC** - Return the results in descending order
 
