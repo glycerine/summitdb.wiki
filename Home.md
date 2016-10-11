@@ -4,7 +4,11 @@
     width="400" height="98" border="0" alt="SummitDB">
 <br>
 <i>This wiki provides documentation for all SummitDB commands. If you would like to learn more about SummitDB please check out the project's main <a href="https://github.com/tidwall/summitdb">README</a> page.</i>
+<br>
+It's recommended to use the <a href="http://redis.io/topics/rediscli">redis-cli</a> to test examples.
 </p>
+
+
 
 ## Keys and Values
 [APPEND](APPEND), 
