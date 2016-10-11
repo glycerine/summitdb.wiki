@@ -13,6 +13,11 @@ There are four major types of indexes that SummitDB supports.
 - [JSON](#json) - document fields. Similar to MongoDB
 - [Spatial](#spatial) - multi-dimensional for geospatial, time, and ranges
 
+===
+
+<a name="text"></a>
+SETINDEX index pattern TEXT [COLLATE collate] [ASC|DESC]
+========================================================
 
 
 
