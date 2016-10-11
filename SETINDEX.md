@@ -21,7 +21,7 @@ SETINDEX name pattern JSON path [CS] [COLLATE collate] [ASC|DESC] [...]
 ------------------------------------------------------------------
 Create an index on a JSON value based on the specified path. The path uses the the [GJSON Path Syntax](https://github.com/tidwall/gjson#path-syntax). The **CS** option indicates that it should be a case-sensitive ordering when the JSON value is a string.
 
-[Multi values](#json-multi-value-index) can be chained together to create a multi-value index, similar to a multi-column SQL index.
+[Multi values](#json---multi-value-index) can be chained together to create a multi-value index, similar to a multi-column SQL index.
 
 
 
