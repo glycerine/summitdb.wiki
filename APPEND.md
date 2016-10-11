@@ -8,7 +8,7 @@ Integer reply: the length of the string after the append operation.
 
 ## Examples
 
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > EXISTS mykey

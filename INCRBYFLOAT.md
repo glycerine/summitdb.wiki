@@ -7,7 +7,7 @@ Increment the string representing a floating point number stored at key by the s
 Bulk string reply: the value of key after the increment.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET mykey 10.50

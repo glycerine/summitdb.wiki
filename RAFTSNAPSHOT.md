@@ -7,7 +7,7 @@ Create a new snapshot of the database.
 Simple string reply: OK if operation was executed correctly.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > RAFTSNAPSHOT

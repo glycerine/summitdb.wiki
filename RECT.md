@@ -18,7 +18,7 @@ This operation is very fast because the values are stored in a [R-tree](https://
 Array reply: list of results. 
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 
 Using [BuntDB Rects](https://github.com/tidwall/buntdb#spatial-bracket-syntax):

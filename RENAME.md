@@ -7,7 +7,7 @@ Renames key to newkey. It returns an error when key does not exist. If newkey al
 Simple string reply
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET mykey "Hello"

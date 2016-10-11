@@ -9,7 +9,7 @@ Integer reply: TTL in milliseconds, or a negative value in order to signal an er
 - -1 if the key exists but has no associated expire.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET mykey "Hello"

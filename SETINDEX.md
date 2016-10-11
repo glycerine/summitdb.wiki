@@ -30,7 +30,7 @@ Set an index ordered by text or binary. This operation will replace an existing 
 Simple string reply: OK if SETINDEX was executed correctly.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 
 Let's say you want to create an index for ordering names:

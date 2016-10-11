@@ -49,7 +49,7 @@ In order to avoid the bandwidth penalty, SummitDB implements the EVALSHA command
 - If the server does not remember a script with this SHA1 digest, a special error is returned telling the client to use EVAL instead.
 
 ## Example:
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > set foo bar

@@ -12,7 +12,7 @@ Integer reply, specifically:
 - 0 if no key was set (at least one key already existed).
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > MSETNX key1 "Hello" key2 "there"

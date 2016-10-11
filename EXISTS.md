@@ -10,7 +10,7 @@ Integer reply, specifically:
 - 0 if the key does not exist.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET key1 "Hello"

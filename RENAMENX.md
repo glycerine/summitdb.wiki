@@ -8,7 +8,7 @@ Integer reply, specifically:
 - 0 if newkey already exists.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET mykey "Hello"

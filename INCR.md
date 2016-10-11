@@ -6,7 +6,7 @@ Increments the number stored at key by one. If the key does not exist, it is set
 Integer reply: the value of key after the increment
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET mykey "10"

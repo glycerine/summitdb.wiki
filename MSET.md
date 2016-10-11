@@ -9,7 +9,7 @@ Sets the given keys to their respective values. [MSET](MSET) replaces existing v
 Simple string reply
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > MSET key1 "Hello" key2 "World"

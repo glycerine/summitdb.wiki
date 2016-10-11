@@ -7,7 +7,7 @@ Returns the stats for the current server.
 Array that consists of fields and values where each field is followed by one value.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > RAFTSTATS

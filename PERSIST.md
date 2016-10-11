@@ -8,7 +8,7 @@ Integer reply, specifically:
 - 0 if key does not exist or does not have an associated timeout.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SET mykey "Hello"

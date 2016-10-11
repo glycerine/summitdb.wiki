@@ -8,7 +8,7 @@ The bit is either set or cleared depending on value, which can be either 0 or 1.
 Integer reply: the original bit value stored at offset.
 
 ## Examples
-*It's recommended to use the [redis-cli](http://redis.io/topics/rediscli) to test these examples.*
+
 
 ```
 > SETBIT mykey 7 1
