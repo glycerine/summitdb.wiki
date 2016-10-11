@@ -76,5 +76,5 @@ Passing keys and arguments as additional EVAL arguments is also very useful in t
 [EVALSHA](EVALSHA),
 [EVALSHARO](EVALSHARO),
 [SCRIPT LOAD](SCRIPT-LOAD),
-[SCRIPT FLUSH](SCRIPT-FLUSH),
+[SCRIPT FLUSH](SCRIPT-FLUSH)
 
