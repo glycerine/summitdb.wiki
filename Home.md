@@ -75,3 +75,6 @@ It's recommended to use the <a href="http://redis.io/topics/rediscli">redis-cli<
 [RAFTSNAPSHOT](RAFTSNAPSHOT),
 [RAFTSTATE](RAFTSTATE),
 [RAFTSTATS](RAFTSTATS)
+
+## Fencing Token
+[FENCE](FENCE)
