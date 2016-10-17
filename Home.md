@@ -23,6 +23,7 @@ It's recommended to use the <a href="http://redis.io/topics/rediscli">redis-cli<
 [EXISTS](EXISTS),
 [EXPIRE](EXPIRE),
 [EXPIREAT](EXPIREAT),
+[FENCE](FENCE),
 [FLUSHDB](FLUSHDB),
 [GET](GET), 
 [GETBIT](GETBIT), 
@@ -76,5 +77,5 @@ It's recommended to use the <a href="http://redis.io/topics/rediscli">redis-cli<
 [RAFTSTATE](RAFTSTATE),
 [RAFTSTATS](RAFTSTATS)
 
-## Fencing Token
-[FENCE](FENCE)
+## System
+[BACKUP](BACKUP)
