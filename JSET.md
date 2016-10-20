@@ -3,7 +3,7 @@
 JSET key path value [RAW]
 =========================
 
-Set a value in the JSON document specified by key based on the provided path. The assigned value type is auto-detected unless the RAW option is provides.
+Set a value in the JSON document specified by key based on the provided path. The assigned value type is auto-detected unless the RAW option is provided.
 
 ## Return value
 Simple string reply: OK if SET was executed correctly. 
