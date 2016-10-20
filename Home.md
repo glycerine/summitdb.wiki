@@ -49,6 +49,12 @@ It's recommended to use the <a href="http://redis.io/topics/rediscli">redis-cli<
 [STRLEN](STRLEN),
 [TTL](TTL)
 
+
+## JSON
+[JSET](https://github.com/tidwall/summitdb/wiki/JSET),
+[JGET](https://github.com/tidwall/summitdb/wiki/JGET),
+[JDEL](https://github.com/tidwall/summitdb/wiki/JDEL)
+
 ## Indexes and Iteration
 [DELINDEX](DELINDEX),
 [INDEXES](INDEXES),
